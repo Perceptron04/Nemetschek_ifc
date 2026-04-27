@@ -1,0 +1,20 @@
+{
+  "input_file": "tp_0501.ifc",
+  "faults_found": [
+    {
+      "type": "missing_beams",
+      "entity_id": null
+    }
+  ],
+  "faults_fixed": [
+    {
+      "type": "missing_beams",
+      "action": "created 0 beams between columns"
+    }
+  ],
+  "method": "hybrid_rule_based_plus_qwen2.5_1.5B_finetuned",
+  "ai_layer": {
+    "status": "applied",
+    "model": "Qwen2.5-1.5B fine-tuned on 85 IFC pairs"
+  }
+}

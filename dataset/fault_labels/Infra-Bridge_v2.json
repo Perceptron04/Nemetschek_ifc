@@ -1,0 +1,5 @@
+{
+  "clean_file": "dataset/clean/Infra-Bridge.ifc",
+  "corrupted_file": "dataset/corrupted/Infra-Bridge_v2.ifc",
+  "faults": []
+}

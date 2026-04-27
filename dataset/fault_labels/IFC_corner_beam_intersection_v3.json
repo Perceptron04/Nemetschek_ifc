@@ -1,0 +1,18 @@
+{
+  "clean_file": "dataset/clean/IFC_corner_beam_intersection.ifc",
+  "corrupted_file": "dataset/corrupted/IFC_corner_beam_intersection_v3.ifc",
+  "faults": [
+    {
+      "type": "truncated_polyline",
+      "entity_id": 1172
+    },
+    {
+      "type": "truncated_polyline",
+      "entity_id": 1303
+    },
+    {
+      "type": "column_too_short",
+      "entity_id": 1096
+    }
+  ]
+}

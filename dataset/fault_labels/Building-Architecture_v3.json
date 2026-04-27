@@ -1,0 +1,10 @@
+{
+  "clean_file": "dataset/clean/Building-Architecture.ifc",
+  "corrupted_file": "dataset/corrupted/Building-Architecture_v3.ifc",
+  "faults": [
+    {
+      "type": "missing_ifcspace",
+      "entity_id": 0
+    }
+  ]
+}

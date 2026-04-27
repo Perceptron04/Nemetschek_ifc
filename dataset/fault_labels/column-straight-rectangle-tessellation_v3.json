@@ -1,0 +1,5 @@
+{
+  "clean_file": "dataset/clean/column-straight-rectangle-tessellation.ifc",
+  "corrupted_file": "dataset/corrupted/column-straight-rectangle-tessellation_v3.ifc",
+  "faults": []
+}

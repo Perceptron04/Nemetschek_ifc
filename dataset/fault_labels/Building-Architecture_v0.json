@@ -1,0 +1,5 @@
+{
+  "clean_file": "dataset/clean/Building-Architecture.ifc",
+  "corrupted_file": "dataset/corrupted/Building-Architecture_v0.ifc",
+  "faults": []
+}

@@ -1,0 +1,15 @@
+torch>=2.0.0
+transformers>=4.35.0
+accelerate>=0.20.3
+peft>=0.3.0
+safetensors>=0.3.0
+huggingface-hub>=0.14.1
+ifcopenshell>=0.7.0
+streamlit>=1.20.0
+numpy>=1.24.0
+matplotlib>=3.6.0
+seaborn>=0.12.0
+tqdm>=4.65.0
+sentencepiece>=0.1.97
+# Optional (only if using 8/4-bit or bnb optimizations)
+# bitsandbytes>=0.39.0

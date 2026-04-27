@@ -1,0 +1,5 @@
+{
+  "clean_file": "dataset/clean/tessellation-with-individual-colors.ifc",
+  "corrupted_file": "dataset/corrupted/tessellation-with-individual-colors_v1.ifc",
+  "faults": []
+}

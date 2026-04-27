@@ -1,0 +1,10 @@
+{
+  "clean_file": "dataset/clean/wall-with-opening-and-window.ifc",
+  "corrupted_file": "dataset/corrupted/wall-with-opening-and-window_v0.ifc",
+  "faults": [
+    {
+      "type": "truncated_polyline",
+      "entity_id": 89
+    }
+  ]
+}

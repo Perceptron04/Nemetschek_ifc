@@ -1,0 +1,5 @@
+{
+  "clean_file": "dataset/clean/Building-Hvac.ifc",
+  "corrupted_file": "dataset/corrupted/Building-Hvac_v2.ifc",
+  "faults": []
+}

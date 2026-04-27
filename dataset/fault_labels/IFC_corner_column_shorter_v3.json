@@ -1,0 +1,18 @@
+{
+  "clean_file": "dataset/clean/IFC_corner_column_shorter.ifc",
+  "corrupted_file": "dataset/corrupted/IFC_corner_column_shorter_v3.ifc",
+  "faults": [
+    {
+      "type": "column_too_short",
+      "entity_id": 104
+    },
+    {
+      "type": "column_too_short",
+      "entity_id": 166
+    },
+    {
+      "type": "column_too_short",
+      "entity_id": 1081
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "clean_file": "dataset/clean/basin-tessellation.ifc",
+  "corrupted_file": "dataset/corrupted/basin-tessellation_v0.ifc",
+  "faults": []
+}

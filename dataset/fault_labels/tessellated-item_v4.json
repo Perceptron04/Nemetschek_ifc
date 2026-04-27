@@ -1,0 +1,5 @@
+{
+  "clean_file": "dataset/clean/tessellated-item.ifc",
+  "corrupted_file": "dataset/corrupted/tessellated-item_v4.ifc",
+  "faults": []
+}

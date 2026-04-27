@@ -1,0 +1,10 @@
+{
+  "clean_file": "dataset/clean/Building-Architecture.ifc",
+  "corrupted_file": "dataset/corrupted/Building-Architecture_v4.ifc",
+  "faults": [
+    {
+      "type": "truncated_polyline",
+      "entity_id": 168
+    }
+  ]
+}

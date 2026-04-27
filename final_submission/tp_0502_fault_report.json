@@ -1,0 +1,24 @@
+{
+  "input_file": "tp_0502.ifc",
+  "faults_found": [
+    {
+      "type": "missing_beams",
+      "entity_id": null
+    }
+  ],
+  "faults_fixed": [
+    {
+      "type": "missing_columns",
+      "action": "created default column grid 3x2"
+    },
+    {
+      "type": "missing_beams",
+      "action": "partial: attribute 'Position' is not optional for entity instance of type 'IFC2X3.IfcExtrudedAreaSolid'"
+    }
+  ],
+  "method": "hybrid_rule_based_plus_qwen2.5_1.5B_finetuned",
+  "ai_layer": {
+    "status": "applied",
+    "model": "Qwen2.5-1.5B fine-tuned on 85 IFC pairs"
+  }
+}

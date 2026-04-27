@@ -1,0 +1,5 @@
+{
+  "clean_file": "dataset/clean/wall-with-opening-and-window.ifc",
+  "corrupted_file": "dataset/corrupted/wall-with-opening-and-window_v4.ifc",
+  "faults": []
+}

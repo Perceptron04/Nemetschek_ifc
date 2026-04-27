@@ -1,0 +1,46 @@
+{
+  "clean_file": "dataset/clean/IFC_model_.ifc",
+  "corrupted_file": "dataset/corrupted/IFC_model__v1.ifc",
+  "faults": [
+    {
+      "type": "truncated_polyline",
+      "entity_id": 1162
+    },
+    {
+      "type": "truncated_polyline",
+      "entity_id": 2261
+    },
+    {
+      "type": "truncated_polyline",
+      "entity_id": 3087
+    },
+    {
+      "type": "column_too_short",
+      "entity_id": 509
+    },
+    {
+      "type": "column_too_short",
+      "entity_id": 567
+    },
+    {
+      "type": "column_too_short",
+      "entity_id": 626
+    },
+    {
+      "type": "column_too_short",
+      "entity_id": 684
+    },
+    {
+      "type": "column_too_short",
+      "entity_id": 858
+    },
+    {
+      "type": "column_too_short",
+      "entity_id": 887
+    },
+    {
+      "type": "column_too_short",
+      "entity_id": 916
+    }
+  ]
+}
